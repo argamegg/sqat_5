@@ -1,0 +1,10 @@
+pages/CartPage.class
+pages/InventoryPage.class
+pages/CheckoutPage.class
+utils/ScreenshotUtil.class
+utils/LoggerUtil.class
+utils/ReportManager.class
+pages/LoginPage.class
+base/BaseTest.class
+tests/SauceDemoTests.class
+utils/DriverFactory.class

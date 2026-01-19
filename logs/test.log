@@ -1,0 +1,62 @@
+2026-01-19 17:33:54 INFO  SauceDemoTests - START TEST: test_checkout_backpack_fullFlow_shouldCompleteOrder
+2026-01-19 17:33:56 INFO  SauceDemoTests - PASSED: test_checkout_backpack_fullFlow_shouldCompleteOrder
+2026-01-19 17:33:56 INFO  SauceDemoTests - END TEST: test_checkout_backpack_fullFlow_shouldCompleteOrder
+2026-01-19 17:33:57 INFO  SauceDemoTests - START TEST: test_login_invalid_shouldShowError
+2026-01-19 17:34:00 INFO  SauceDemoTests - PASSED: test_login_invalid_shouldShowError
+2026-01-19 17:34:00 INFO  SauceDemoTests - END TEST: test_login_invalid_shouldShowError
+2026-01-19 17:34:00 INFO  SauceDemoTests - START TEST: test_login_valid_shouldOpenInventory
+2026-01-19 17:34:04 INFO  SauceDemoTests - PASSED: test_login_valid_shouldOpenInventory
+2026-01-19 17:34:04 INFO  SauceDemoTests - END TEST: test_login_valid_shouldOpenInventory
+2026-01-19 17:36:04 INFO  SauceDemoTests - START TEST: test_checkout_backpack_fullFlow_shouldCompleteOrder
+2026-01-19 17:36:05 ERROR SauceDemoTests - FAILED: test_checkout_backpack_fullFlow_shouldCompleteOrder | Reason: org.openqa.selenium.ElementNotInteractableException: element not interactable
+  (Session info: chrome=144.0.7559.59)
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.1', java.version: '25.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [a234b5a11385c9a6d21530d8086eca83, sendKeysToElement {value=[Ljava.lang.CharSequence;@48eb9836, id=f.AD36DBF290F3BE557504CBC7A7C2C16E.d.0716DBBF966A8667DA477B135CDF815F.e.19}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 144.0.7559.59, chrome: {chromedriverVersion: 144.0.7559.31 (18537d992890..., userDataDir: /var/folders/n2/6qvr5q8x3s9...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60624}, goog:processID: 60679, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:60624/devtoo..., se:cdpVersion: 144.0.7559.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on mac (a234b5a11385c9a6d21530d8086eca83)] -> id: first-name]
+Session ID: a234b5a11385c9a6d21530d8086eca83
+2026-01-19 17:36:06 INFO  SauceDemoTests - END TEST: test_checkout_backpack_fullFlow_shouldCompleteOrder
+2026-01-19 17:36:07 INFO  SauceDemoTests - START TEST: test_login_invalid_shouldShowError
+2026-01-19 17:36:09 INFO  SauceDemoTests - PASSED: test_login_invalid_shouldShowError
+2026-01-19 17:36:10 INFO  SauceDemoTests - END TEST: test_login_invalid_shouldShowError
+2026-01-19 17:36:10 INFO  SauceDemoTests - START TEST: test_login_valid_shouldOpenInventory
+2026-01-19 17:36:11 ERROR SauceDemoTests - FAILED: test_login_valid_shouldOpenInventory | Reason: java.lang.AssertionError: Expected Inventory page title 'Products' expected [Productssssss] but found [Products]
+2026-01-19 17:36:12 INFO  SauceDemoTests - END TEST: test_login_valid_shouldOpenInventory
+2026-01-19 17:40:45 INFO  SauceDemoTests - START TEST: test_checkout_backpack_fullFlow_shouldCompleteOrder
+2026-01-19 17:40:49 INFO  SauceDemoTests - PASSED: test_checkout_backpack_fullFlow_shouldCompleteOrder
+2026-01-19 17:40:49 INFO  SauceDemoTests - END TEST: test_checkout_backpack_fullFlow_shouldCompleteOrder
+2026-01-19 17:40:49 INFO  SauceDemoTests - START TEST: test_login_invalid_shouldShowError
+2026-01-19 17:40:51 INFO  SauceDemoTests - PASSED: test_login_invalid_shouldShowError
+2026-01-19 17:40:51 INFO  SauceDemoTests - END TEST: test_login_invalid_shouldShowError
+2026-01-19 17:40:52 INFO  SauceDemoTests - START TEST: test_login_valid_shouldOpenInventory
+2026-01-19 17:40:55 INFO  SauceDemoTests - PASSED: test_login_valid_shouldOpenInventory
+2026-01-19 17:40:55 INFO  SauceDemoTests - END TEST: test_login_valid_shouldOpenInventory
+2026-01-19 17:41:31 INFO  SauceDemoTests - START TEST: test_checkout_backpack_fullFlow_shouldCompleteOrder
+2026-01-19 17:41:36 INFO  SauceDemoTests - PASSED: test_checkout_backpack_fullFlow_shouldCompleteOrder
+2026-01-19 17:41:36 INFO  SauceDemoTests - END TEST: test_checkout_backpack_fullFlow_shouldCompleteOrder
+2026-01-19 17:41:36 INFO  SauceDemoTests - START TEST: test_login_invalid_shouldShowError
+2026-01-19 17:41:40 INFO  SauceDemoTests - PASSED: test_login_invalid_shouldShowError
+2026-01-19 17:41:40 INFO  SauceDemoTests - END TEST: test_login_invalid_shouldShowError
+2026-01-19 17:41:41 INFO  SauceDemoTests - START TEST: test_login_valid_shouldOpenInventory
+2026-01-19 17:41:42 INFO  SauceDemoTests - PASSED: test_login_valid_shouldOpenInventory
+2026-01-19 17:41:42 INFO  SauceDemoTests - END TEST: test_login_valid_shouldOpenInventory
+2026-01-19 17:41:55 INFO  SauceDemoTests - START TEST: test_checkout_backpack_fullFlow_shouldCompleteOrder
+2026-01-19 17:41:58 INFO  SauceDemoTests - PASSED: test_checkout_backpack_fullFlow_shouldCompleteOrder
+2026-01-19 17:41:58 INFO  SauceDemoTests - END TEST: test_checkout_backpack_fullFlow_shouldCompleteOrder
+2026-01-19 17:41:59 INFO  SauceDemoTests - START TEST: test_login_invalid_shouldShowError
+2026-01-19 17:42:00 INFO  SauceDemoTests - PASSED: test_login_invalid_shouldShowError
+2026-01-19 17:42:00 INFO  SauceDemoTests - END TEST: test_login_invalid_shouldShowError
+2026-01-19 17:42:01 INFO  SauceDemoTests - START TEST: test_login_valid_shouldOpenInventory
+2026-01-19 17:42:04 INFO  SauceDemoTests - PASSED: test_login_valid_shouldOpenInventory
+2026-01-19 17:42:04 INFO  SauceDemoTests - END TEST: test_login_valid_shouldOpenInventory
+2026-01-19 17:42:35 INFO  SauceDemoTests - START TEST: test_checkout_backpack_fullFlow_shouldCompleteOrder
+2026-01-19 17:42:37 INFO  SauceDemoTests - PASSED: test_checkout_backpack_fullFlow_shouldCompleteOrder
+2026-01-19 17:42:37 INFO  SauceDemoTests - END TEST: test_checkout_backpack_fullFlow_shouldCompleteOrder
+2026-01-19 17:42:37 INFO  SauceDemoTests - START TEST: test_login_invalid_shouldShowError
+2026-01-19 17:42:38 INFO  SauceDemoTests - PASSED: test_login_invalid_shouldShowError
+2026-01-19 17:42:39 INFO  SauceDemoTests - END TEST: test_login_invalid_shouldShowError
+2026-01-19 17:42:39 INFO  SauceDemoTests - START TEST: test_login_valid_shouldOpenInventory
+2026-01-19 17:42:43 ERROR SauceDemoTests - FAILED: test_login_valid_shouldOpenInventory | Reason: java.lang.AssertionError: Expected Inventory page title 'Products' expected [Productssss] but found [Products]
+2026-01-19 17:42:43 INFO  SauceDemoTests - END TEST: test_login_valid_shouldOpenInventory

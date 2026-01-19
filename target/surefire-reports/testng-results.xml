@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="2" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-19T17:42:33 GMT+05:00" name="SauceDemo Suite" finished-at="2026-01-19T17:42:43 GMT+05:00" duration-ms="10254">
+    <groups>
+    </groups>
+    <test started-at="2026-01-19T17:42:33 GMT+05:00" name="UI Tests" finished-at="2026-01-19T17:42:43 GMT+05:00" duration-ms="10254">
+      <class name="tests.SauceDemoTests">
+        <test-method is-config="true" signature="beforeSuite()[pri:0, instance:tests.SauceDemoTests@5276e6b0]" started-at="2026-01-19T17:42:33 GMT+05:00" name="beforeSuite" finished-at="2026-01-19T17:42:33 GMT+05:00" duration-ms="74" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeSuite -->
+        <test-method is-config="true" signature="setup(java.lang.reflect.Method)[pri:0, instance:tests.SauceDemoTests@5276e6b0]" started-at="2026-01-19T17:42:33 GMT+05:00" name="setup" finished-at="2026-01-19T17:42:35 GMT+05:00" duration-ms="1608" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.SauceDemoTests.test_checkout_backpack_fullFlow_shouldCompleteOrder()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test_checkout_backpack_fullFlow_shouldCompleteOrder()[pri:0, instance:tests.SauceDemoTests@5276e6b0]" started-at="2026-01-19T17:42:35 GMT+05:00" name="test_checkout_backpack_fullFlow_shouldCompleteOrder" finished-at="2026-01-19T17:42:37 GMT+05:00" duration-ms="1893" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_checkout_backpack_fullFlow_shouldCompleteOrder -->
+        <test-method is-config="true" signature="teardown(org.testng.ITestResult)[pri:0, instance:tests.SauceDemoTests@5276e6b0]" started-at="2026-01-19T17:42:37 GMT+05:00" name="teardown" finished-at="2026-01-19T17:42:37 GMT+05:00" duration-ms="98" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=test_checkout_backpack_fullFlow_shouldCompleteOrder status=SUCCESS method=SauceDemoTests.test_checkout_backpack_fullFlow_shouldCompleteOrder()[pri:0, instance:tests.SauceDemoTests@5276e6b0] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup(java.lang.reflect.Method)[pri:0, instance:tests.SauceDemoTests@5276e6b0]" started-at="2026-01-19T17:42:37 GMT+05:00" name="setup" finished-at="2026-01-19T17:42:37 GMT+05:00" duration-ms="709" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.SauceDemoTests.test_login_invalid_shouldShowError()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test_login_invalid_shouldShowError()[pri:0, instance:tests.SauceDemoTests@5276e6b0]" started-at="2026-01-19T17:42:37 GMT+05:00" name="test_login_invalid_shouldShowError" finished-at="2026-01-19T17:42:38 GMT+05:00" duration-ms="1084" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_login_invalid_shouldShowError -->
+        <test-method is-config="true" signature="teardown(org.testng.ITestResult)[pri:0, instance:tests.SauceDemoTests@5276e6b0]" started-at="2026-01-19T17:42:38 GMT+05:00" name="teardown" finished-at="2026-01-19T17:42:39 GMT+05:00" duration-ms="84" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=test_login_invalid_shouldShowError status=SUCCESS method=SauceDemoTests.test_login_invalid_shouldShowError()[pri:0, instance:tests.SauceDemoTests@5276e6b0] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup(java.lang.reflect.Method)[pri:0, instance:tests.SauceDemoTests@5276e6b0]" started-at="2026-01-19T17:42:39 GMT+05:00" name="setup" finished-at="2026-01-19T17:42:39 GMT+05:00" duration-ms="515" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.SauceDemoTests.test_login_valid_shouldOpenInventory()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="test_login_valid_shouldOpenInventory()[pri:0, instance:tests.SauceDemoTests@5276e6b0]" started-at="2026-01-19T17:42:39 GMT+05:00" name="test_login_valid_shouldOpenInventory" finished-at="2026-01-19T17:42:43 GMT+05:00" duration-ms="4037" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Expected Inventory page title 'Products' expected [Productssss] but found [Products]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Expected Inventory page title 'Products' expected [Productssss] but found [Products]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at tests.SauceDemoTests.test_login_valid_shouldOpenInventory(SauceDemoTests.java:25)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_login_valid_shouldOpenInventory -->
+        <test-method is-config="true" signature="teardown(org.testng.ITestResult)[pri:0, instance:tests.SauceDemoTests@5276e6b0]" started-at="2026-01-19T17:42:43 GMT+05:00" name="teardown" finished-at="2026-01-19T17:42:43 GMT+05:00" duration-ms="213" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=test_login_valid_shouldOpenInventory status=FAILURE method=SauceDemoTests.test_login_valid_shouldOpenInventory()[pri:0, instance:tests.SauceDemoTests@5276e6b0] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="afterSuite()[pri:0, instance:tests.SauceDemoTests@5276e6b0]" started-at="2026-01-19T17:42:43 GMT+05:00" name="afterSuite" finished-at="2026-01-19T17:42:43 GMT+05:00" duration-ms="102" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterSuite -->
+      </class> <!-- tests.SauceDemoTests -->
+    </test> <!-- UI Tests -->
+  </suite> <!-- SauceDemo Suite -->
+</testng-results>
